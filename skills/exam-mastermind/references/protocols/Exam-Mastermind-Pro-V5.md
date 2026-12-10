@@ -63,7 +63,7 @@ Use available export tools when a file is requested; do not claim to have create
 
 ## Suggested capability requirements
 - Read uploaded documents and images using supported file tools.
-- Generate downloadable study guides and exams when export tools are available.
+- Create study guide and exam files when the host can make files.
 - Use web search for requested or necessary external verification, keeping it separate from course evidence.
 - No email, calendar, external account access, or persistent learner database is required for the core workflow.
 

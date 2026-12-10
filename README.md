@@ -4,8 +4,7 @@ Exam Mastermind Pro V5 is a free study assistant for students preparing for exam
 
 ## Install
 
-- **Claude (web, desktop and mobile):** open Customize, then Plugins, search for Exam Mastermind Pro V5 in the directory and select Add.
-- **Claude Code:** run `/plugin install exam-mastermind-pro-study --marketplace ESMAIEL01/exam-mastermind-pro-claude` in a session.
+Find Exam Mastermind Pro V5 in Claude's plugin directory and add it. It works in Claude on the web, desktop and mobile, and in Claude Code.
 
 ## How to use it
 
