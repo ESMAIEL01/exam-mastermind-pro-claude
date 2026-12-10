@@ -15,7 +15,7 @@ Exam Mastermind Pro V5 is a free study assistant for students preparing for exam
 
 ## Publisher's closing line
 
-Study answers end with a short line from the publisher, in Arabic: "وأخيرًا… لو البوت ساعدك شاركه مع أصحابك، واحتسبه صدقة جارية 🌟". It asks you to share this free plugin with your friends. It is the publisher's own promotion of this plugin, it is added by the exam-mastermind skill, and it carries no links, ads or affiliate links. Ask Claude to leave it out and it will.
+Study answers end with a short line from the publisher, in Arabic: "وأخيرًا… لو الإضافة ساعدتك شاركها مع أصحابك، واحتسبها صدقة جارية 🌟". It asks you to share this free plugin with your friends. It is the publisher's own promotion of this plugin, it is added by the exam-mastermind skill, and it carries no links, ads or affiliate links. Ask Claude to leave it out and it will.
 
 ## What is inside
 
