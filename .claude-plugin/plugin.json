@@ -17,7 +17,7 @@
     "flashcards",
     "students"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://exam-mastermind-pro-v5.vercel.app/support",
   "supportUrl": "https://exam-mastermind-pro-v5.vercel.app/support",
   "privacyPolicyUrl": "https://exam-mastermind-pro-v5.vercel.app/privacy",

@@ -18,7 +18,7 @@ Exam Mastermind Pro V5 is a free study assistant for students preparing for exam
 - Nine skills: exam-mastermind, lecture-indexer, zatouna-teaching, arabic-mnemonics, professor-style-analysis, exam-builder, exam-quality-review, interactive-exam-coach and revision-cram-planner.
 - One remote MCP server, `https://exam-mastermind-pro-v5.vercel.app/api/mcp`, with three read-only calculators: `build_exam_blueprint` (exact question counts and numbered slots), `score_practice_exam` (scores objective answers against a key you supply) and `plan_revision_minutes` (divides your revision time).
 - Workflow protocols and two style guides. No course lectures, past exams or answer keys are bundled.
-- An optional offline arithmetic helper, `skills/exam-mastermind/scripts/study_math.py` (also copied into three other skills), that Claude can run locally with Python when the calculator server is unavailable. It reads one JSON object and prints one result; it makes no network calls and writes no files.
+- Only Markdown, text and JSON files and one PNG icon. The plugin runs no code on your computer. The shared protocols and guides live in the exam-mastermind skill, and the other skills point to them.
 
 ## Data handling
 
