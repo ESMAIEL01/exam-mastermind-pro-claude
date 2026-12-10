@@ -1,0 +1,14 @@
+{
+  "name": "exam-mastermind-pro",
+  "owner": {
+    "name": "Ismail Ahmed Saad Mahrous",
+    "url": "https://exam-mastermind-pro-v5.vercel.app/"
+  },
+  "description": "Free study tools for students: Exam Mastermind Pro V5 for Claude.",
+  "plugins": [
+    {
+      "name": "exam-mastermind-pro-study",
+      "source": "./"
+    }
+  ]
+}

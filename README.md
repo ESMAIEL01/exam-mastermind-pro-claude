@@ -1,0 +1,33 @@
+# Exam Mastermind Pro V5 for Claude
+
+Exam Mastermind Pro V5 is a free study assistant for students preparing for exams. Upload your lectures, slides or notes, and it organizes them into a teaching index, explains each concept in English and Egyptian Arabic with the English scientific terms kept, writes Zatouna study notes and mnemonics, and builds practice exams grounded only in your own material. It can quiz you one question at a time, review your mistakes in the same chat, and split your remaining revision time across topics.
+
+## Install
+
+- **Claude (web, desktop and mobile):** open Customize, then Plugins, search for Exam Mastermind Pro V5 in the directory and select Add.
+- **Claude Code:** run `/plugin install exam-mastermind-pro-study --marketplace ESMAIEL01/exam-mastermind-pro-claude` in a session.
+
+## How to use it
+
+1. Start a new chat and upload or paste a lecture.
+2. Ask in your own words, for example "اشرح لي المحاضرة دي", "Arabic & English together: Part 2 + Part 3", "اعمل لي تهشيشات", "امتحني واحدة واحدة" or "Plan 20 questions on these three topics".
+3. Check generated content and answer keys against your course materials. Practice priorities are not guarantees of future exam content, and scores are not official grades.
+
+## What is inside
+
+- Nine skills: exam-mastermind, lecture-indexer, zatouna-teaching, arabic-mnemonics, professor-style-analysis, exam-builder, exam-quality-review, interactive-exam-coach and revision-cram-planner.
+- One remote MCP server, `https://exam-mastermind-pro-v5.vercel.app/api/mcp`, with three read-only calculators: `build_exam_blueprint` (exact question counts and numbered slots), `score_practice_exam` (scores objective answers against a key you supply) and `plan_revision_minutes` (divides your revision time).
+- Workflow protocols and two style guides. No course lectures, past exams or answer keys are bundled.
+- An optional offline arithmetic helper, `skills/exam-mastermind/scripts/study_math.py` (also copied into three other skills), that Claude can run locally with Python when the calculator server is unavailable. It reads one JSON object and prints one result; it makes no network calls and writes no files.
+
+## Data handling
+
+Your lecture text, question wording, names and topic names stay in the conversation. The calculator tools receive only numbers, option positions and anonymous topic IDs such as T1 and T2. The server needs no sign-in, keeps no learner records and does not store tool inputs. See the [privacy policy](https://exam-mastermind-pro-v5.vercel.app/privacy) and [terms](https://exam-mastermind-pro-v5.vercel.app/terms).
+
+## Support
+
+Help and contact details: https://exam-mastermind-pro-v5.vercel.app/support
+
+## العربية
+
+إضافة مجانية للمذاكرة على Claude. ارفع محاضرتك وهي تشرحها لك بالمصري مع المصطلحات الإنجليزية، وتعمل لك ملخص الزتونة وطرق الحفظ، وامتحانات تدريبية من مادتك أنت بس، وتسألك سؤال سؤال، وتوزع لك وقت المراجعة. أدوات الحساب بتستقبل أرقام ورموز مجهولة بس، وكلام المحاضرة بيفضل جوه المحادثة.

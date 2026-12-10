@@ -1,0 +1,25 @@
+{
+  "name": "exam-mastermind-pro-study",
+  "displayName": "Exam Mastermind Pro V5",
+  "version": "5.2.4",
+  "description": "A free study assistant that turns your lectures and notes into Zatouna study guides, bilingual English and Egyptian Arabic explanations, mnemonics, source-grounded practice exams, interactive quizzes and revision plans.",
+  "author": {
+    "name": "Ismail Ahmed Saad Mahrous",
+    "url": "https://exam-mastermind-pro-v5.vercel.app/"
+  },
+  "homepage": "https://exam-mastermind-pro-v5.vercel.app/",
+  "license": "LicenseRef-Exam-Mastermind-Free-Use",
+  "keywords": [
+    "education",
+    "study",
+    "exam-preparation",
+    "arabic",
+    "flashcards",
+    "students"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://exam-mastermind-pro-v5.vercel.app/support",
+  "supportUrl": "https://exam-mastermind-pro-v5.vercel.app/support",
+  "privacyPolicyUrl": "https://exam-mastermind-pro-v5.vercel.app/privacy",
+  "termsOfServiceUrl": "https://exam-mastermind-pro-v5.vercel.app/terms"
+}
