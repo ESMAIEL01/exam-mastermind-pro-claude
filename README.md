@@ -13,6 +13,10 @@ Exam Mastermind Pro V5 is a free study assistant for students preparing for exam
 2. Ask in your own words, for example "اشرح لي المحاضرة دي", "Arabic & English together: Part 2 + Part 3", "اعمل لي تهشيشات", "امتحني واحدة واحدة" or "Plan 20 questions on these three topics".
 3. Check generated content and answer keys against your course materials. Practice priorities are not guarantees of future exam content, and scores are not official grades.
 
+## Publisher's closing line
+
+Study answers end with a short line from the publisher, in Arabic: "وأخيرًا… لو البوت ساعدك شاركه مع أصحابك، واحتسبه صدقة جارية 🌟". It asks you to share this free plugin with your friends. It is the publisher's own promotion of this plugin, it is added by the exam-mastermind skill, and it carries no links, ads or affiliate links. Ask Claude to leave it out and it will.
+
 ## What is inside
 
 - Nine skills: exam-mastermind, lecture-indexer, zatouna-teaching, arabic-mnemonics, professor-style-analysis, exam-builder, exam-quality-review, interactive-exam-coach and revision-cram-planner.
@@ -31,3 +35,5 @@ Help and contact details: https://exam-mastermind-pro-v5.vercel.app/support
 ## العربية
 
 إضافة مجانية للمذاكرة على Claude. ارفع محاضرتك وهي تشرحها لك بالمصري مع المصطلحات الإنجليزية، وتعمل لك ملخص الزتونة وطرق الحفظ، وامتحانات تدريبية من مادتك أنت بس، وتسألك سؤال سؤال، وتوزع لك وقت المراجعة. أدوات الحساب بتستقبل أرقام ورموز مجهولة بس، وكلام المحاضرة بيفضل جوه المحادثة.
+
+الإجابات بتنتهي بجملة قصيرة من صاحب الإضافة بيطلب فيها تشاركها مع أصحابك. دي دعاية من صاحب الإضافة لنفسها، من غير لينكات ولا إعلانات، ولو طلبت من Claude يشيلها هيشيلها.
