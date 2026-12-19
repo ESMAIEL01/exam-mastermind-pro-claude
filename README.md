@@ -16,6 +16,10 @@ Find Exam Mastermind Pro V5 in Claude's plugin directory and add it. It works in
 
 Study answers end with a short line from the publisher, in Arabic: "وأخيرًا… لو الإضافة ساعدتك شاركها مع أصحابك، واحتسبها صدقة جارية 🌟". It asks you to share this free plugin with your friends. It is the publisher's own promotion of this plugin, it is added by the exam-mastermind skill, and it carries no links, ads or affiliate links. Ask Claude to leave it out and it will.
 
+## Itqan, the publisher's own study planner
+
+The plugin connects to Itqan, a study planner made by the same publisher, so a student who pastes an Itqan study code can save a quiz score and weak topics there. This is the publisher's own service. The plugin brings up Itqan only when you mention it or paste a code, never as an advertisement in other answers, and it saves nothing without your yes.
+
 ## What is inside
 
 - Nine skills: exam-mastermind, lecture-indexer, zatouna-teaching, arabic-mnemonics, professor-style-analysis, exam-builder, exam-quality-review, interactive-exam-coach and revision-cram-planner.
@@ -34,6 +38,6 @@ Help and contact details: https://exam-mastermind-pro-v5.vercel.app/support
 
 ## العربية
 
-إضافة مجانية للمذاكرة على Claude. ارفع محاضرتك وهي تشرحها لك بالمصري مع المصطلحات الإنجليزية، وتعمل لك ملخص الزتونة وطرق الحفظ، وامتحانات تدريبية من مادتك أنت بس، وتسألك سؤال سؤال، وتوزع لك وقت المراجعة. ولو معاك كود مذاكرة من إتقان، بعد ما تخلص امتحانك تقدر تحفظ نتيجتك والموضوعات اللي غلطت فيها في المراجعة المتباعدة بتاعتك بموافقتك. أدوات الحساب بتستقبل أرقام ورموز مجهولة بس، وكلام المحاضرة بيفضل جوه المحادثة.
+إضافة مجانية للمذاكرة على Claude. ارفع محاضرتك وهي تشرحها لك بالمصري مع المصطلحات الإنجليزية، وتعمل لك ملخص الزتونة وطرق الحفظ، وامتحانات تدريبية من مادتك أنت بس، وتسألك سؤال سؤال، وتوزع لك وقت المراجعة. ولو معاك كود مذاكرة من إتقان، بعد ما تخلص امتحانك تقدر تحفظ نتيجتك والموضوعات اللي غلطت فيها في المراجعة المتباعدة بتاعتك بموافقتك. إتقان خدمة تانية من نفس صاحب الإضافة، والإضافة مش بتجيب سيرتها غير لو انت ذكرتها أو حطيت كود، ومش بتحفظ حاجة من غير موافقتك. أدوات الحساب بتستقبل أرقام ورموز مجهولة بس، وكلام المحاضرة بيفضل جوه المحادثة.
 
 الإجابات بتنتهي بجملة قصيرة من صاحب الإضافة بيطلب فيها تشاركها مع أصحابك. دي دعاية من صاحب الإضافة لنفسها، من غير لينكات ولا إعلانات، ولو طلبت من Claude يشيلها هيشيلها.
