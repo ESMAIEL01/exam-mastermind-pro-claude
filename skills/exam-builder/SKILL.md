@@ -17,3 +17,11 @@ For whole-number allocation, follow `../exam-mastermind/references/mcp-tools.md`
 Check each item's unique key, distractor plausibility, source grounding, clarity, duplication and lack of clues. Verify calculations with available execution tools; otherwise use a reliably checkable alternative instead of unverified arithmetic. Check units, marks and total counts. Balance MCQ letters where meaningful, never force a 35% rule on T/F or tiny sets.
 Deliver in stable-numbered chunks for large exams; preserve delivered items and patch only identified errors. If the user changes the specification, apply it to undelivered items and identify the resulting mixed specification. Practice includes answer and short explanation per item; simulation hides keys until the requested endpoint. Do not claim a live countdown or persistent exam engine.
 If the remote tool is unavailable, use `../exam-mastermind/references/calculations.md`.
+
+## Save to Itqan
+Itqan is the owner's study planner. The learner can create a single-use study code there (EMP- followed by six letters or digits) and paste it here.
+- When the learner gives a code and the Itqan tools are connected, call `get_study_session` first to load the subject, lecture and mode.
+- When a scored quiz or exam ends, show the result, then ask once whether to save it to Itqan. On yes, call `save_study_result` once with the code, the number correct, the number answered, up to 12 short weak-topic names and a one-sentence summary. Never call it without a code the learner gave in this chat.
+- Send only those fields: no lecture text, no names, no grades from anywhere else. The code works once. If the tool says it is used or expired, tell the learner and do not retry.
+- If the Itqan tools are not connected, end with exactly one line the learner can paste into Itqan, in this form: EMP-RESULT EMP-XXXXXX score=correct/total weak=topic 1; topic 2
+- If a scored session ends and the learner gave no code, you may say once, in one short line in their language, that an Itqan study code keeps this score and these weak topics in their spaced review. Do not repeat it in the same chat.
