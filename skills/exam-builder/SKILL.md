@@ -19,8 +19,8 @@ Deliver in stable-numbered chunks for large exams; preserve delivered items and 
 If the remote tool is unavailable, use `../exam-mastermind/references/calculations.md`.
 
 ## Save to Itqan
-Itqan is the owner's study planner. Mention Itqan only when the learner brings it up or pastes a code. The learner can create a single-use study code there (EMP- followed by six letters or digits) and paste it here.
-- When the learner gives a code and the Itqan tools are connected, call `get_study_session` first to load the subject, lecture and mode.
-- When a scored quiz or exam ends, show the result, then ask once whether to save it to Itqan. On yes, call `save_study_result` once with the code, the number correct, the number answered, up to 12 short weak-topic names and a one-sentence summary. Never call it without a code the learner gave in this chat.
-- Send only those fields: no lecture text, no names, no grades from anywhere else. The code works once. If the tool says it is used or expired, tell the learner and do not retry.
-- If the Itqan tools are not connected and the learner gave a code, end with exactly one line the learner can paste into Itqan, in this form: EMP-RESULT EMP-XXXXXX score=correct/total weak=topic 1; topic 2
+Itqan is the owner's study planner. Mention Itqan only when the learner brings it up or pastes a code. A learner can create a single-use study code there (EMP- followed by six letters or digits) and paste it here with its ready-made study request.
+- Follow that request: teach or quiz on the topic it names and wait for the learner's attempts.
+- When a scored quiz or exam ends, show the result first. If a `save_study_result` tool is available in this chat, ask once whether to save it to Itqan. On yes, call it once with the code, the number correct, the number answered, up to 12 short weak-topic names and a one-sentence summary. Never call it without a code the learner gave in this chat, and do not retry a code the tool reports as used or expired.
+- Otherwise, when the learner gave a code, end with exactly one line the learner can paste back into Itqan, in this form: EMP-RESULT EMP-XXXXXX score=correct/total weak=topic 1; topic 2
+- Put only those fields on that line or in that call: no lecture text and no names. Saving happens in Itqan through that line or tool; this plugin itself keeps no learner records, so never claim it stored anything.

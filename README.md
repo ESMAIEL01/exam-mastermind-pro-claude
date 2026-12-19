@@ -18,19 +18,19 @@ Study answers end with a short line from the publisher, in Arabic: "وأخيرً
 
 ## Itqan, the publisher's own study planner
 
-The plugin connects to Itqan, a study planner made by the same publisher, so a student who pastes an Itqan study code can save a quiz score and weak topics there. This is the publisher's own service. The plugin brings up Itqan only when you mention it or paste a code, never as an advertisement in other answers, and it saves nothing without your yes.
+The plugin can hand a quiz result to Itqan, a study planner made by the same publisher, when a student pastes an Itqan study code. The plugin itself connects only to the calculator server listed below. This is the publisher's own service. The plugin brings up Itqan only when you mention it or paste a code, never as an advertisement in other answers, and it saves nothing without your yes.
 
 ## What is inside
 
 - Nine skills: exam-mastermind, lecture-indexer, zatouna-teaching, arabic-mnemonics, professor-style-analysis, exam-builder, exam-quality-review, interactive-exam-coach and revision-cram-planner.
 - One remote MCP server, `https://exam-mastermind-pro-v5.vercel.app/api/mcp`, with three read-only calculators: `build_exam_blueprint` (exact question counts and numbered slots), `score_practice_exam` (scores objective answers against a key you supply) and `plan_revision_minutes` (divides your revision time).
-- A second remote MCP server, Itqan (`https://itqanedu.pages.dev/mcp`), with two tools keyed only by a single-use study code you create in Itqan: `get_study_session` (reads the subject and mode for that code) and `save_study_result` (saves your score and weak topics to your Itqan spaced review, only after you say yes).
+- A Save to Itqan step in three skills: when you paste a study code from Itqan, the publisher's study planner, Claude ends a scored quiz with one result line you paste back into Itqan (or uses Itqan's save tool if you connected it yourself, after asking).
 - Workflow protocols and two style guides. No course lectures, past exams or answer keys are bundled.
 - Only Markdown, text and JSON files and one PNG icon. The plugin runs no code on your computer. The shared protocols and guides live in the exam-mastermind skill, and the other skills point to them.
 
 ## Data handling
 
-Your lecture text, question wording, names and topic names stay in the conversation. The calculator tools receive only numbers, option positions and anonymous topic IDs such as T1 and T2. The server needs no sign-in, keeps no learner records and does not store tool inputs. The Itqan tools are used only when you paste an Itqan study code: they receive that code, your score, the number of questions and up to 12 short weak-topic names, and Itqan keeps them in your own profile. See the [privacy policy](https://exam-mastermind-pro-v5.vercel.app/privacy) and [terms](https://exam-mastermind-pro-v5.vercel.app/terms).
+Your lecture text, question wording, names and topic names stay in the conversation. The calculator tools receive only numbers, option positions and anonymous topic IDs such as T1 and T2. The server needs no sign-in, keeps no learner records and does not store tool inputs. When you paste an Itqan study code, the result line holds only that code, your score and up to 12 short weak-topic names, and you decide whether to paste it into Itqan. See the [privacy policy](https://exam-mastermind-pro-v5.vercel.app/privacy) and [terms](https://exam-mastermind-pro-v5.vercel.app/terms).
 
 ## Support
 

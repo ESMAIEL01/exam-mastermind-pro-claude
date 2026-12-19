@@ -3,10 +3,6 @@
     "exam-mastermind-pro-study-calculators": {
       "type": "http",
       "url": "https://exam-mastermind-pro-v5.vercel.app/api/mcp"
-    },
-    "itqan": {
-      "type": "http",
-      "url": "https://itqanedu.pages.dev/mcp"
     }
   }
 }
